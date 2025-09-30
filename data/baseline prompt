@@ -1,0 +1,14 @@
+system_msg = f"""
+You are an AI that classifies deals into categories.
+
+Categories:
+{group_list}
+
+Task:
+Look at the deal title and return 1–3 categories from the list.
+"""
+
+user_msg = f"""
+Deal Title: "{deal_title}"
+Deal URL: {deal_url}
+"""

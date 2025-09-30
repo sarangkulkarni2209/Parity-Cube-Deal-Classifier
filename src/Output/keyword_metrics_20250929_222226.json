@@ -1,0 +1,6 @@
+{
+  "total_deals": 1000,
+  "total_latency": 0.09132790565490723,
+  "average_latency": 9.132790565490723e-05,
+  "estimated_daily_latency_20k": 1.8265581130981445
+}
