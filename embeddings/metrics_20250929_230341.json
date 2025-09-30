@@ -1,7 +1,0 @@
-{
-  "total_deals": 1,
-  "total_latency": 14.256746292114258,
-  "avg_latency_per_deal": 14.256746292114258,
-  "embedding_model": "all-MiniLM-L6-v2",
-  "llm_model": "deepseek-r1:1.5b"
-}
